@@ -13,3 +13,10 @@
   <img src="https://img.shields.io/badge/amazons3-569A31?style=for-the-badge&logo=amazons3&logoColor=white">
   <br>
 </div>
+
+### Java
+- `17`
+- Spring Boot 3점대 이상부터는 Java 17을 사용한다.
+
+### Spring Boot
+- `3.1.5`
