@@ -12,4 +12,4 @@
 ## ⛵프론트엔드
 
 ## ⚙️백엔드
-- [👨‍🔧기술 스택](https://github.com/jazz-meet/jazz-meet/wiki/%F0%9F%91%A8%E2%80%8D%F0%9F%94%A7%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+- [👨‍🔧기술 스택](https://github.com/jazz-meet/jazz-meet/wiki/%5BBE%5D%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
