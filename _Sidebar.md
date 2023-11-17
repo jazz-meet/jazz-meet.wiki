@@ -1,6 +1,6 @@
 ## 🎺재즈밋
 - 서비스 소개
-- 요구 사항
+- [요구 사항](https://github.com/jazz-meet/jazz-meet/wiki/%EC%9A%94%EA%B5%AC%EC%82%AC%ED%95%AD)
 - Infra
 - [🛠️API 명세서](https://github.com/jazz-meet/jazz-meet/wiki/%F0%9F%9B%A0%EF%B8%8FAPI-%EB%AA%85%EC%84%B8%EC%84%9C)
 - [👨‍🔧기술 스택](https://github.com/jazz-meet/jazz-meet/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
