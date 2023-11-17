@@ -1,4 +1,4 @@
-<div align=center><h1>기술 스택</h1></div>
+<div align=center><h2>👨‍🔧기술 스택</h2></div>
 <div align=center> 
   <img src="https://img.shields.io/badge/java-007396?style=for-the-badge&logo=java&logoColor=white"> 
   <br>
